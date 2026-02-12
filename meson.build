@@ -46,7 +46,7 @@ absl_dep = [
   cpp.find_library('absl_flags_internal'),
   cpp.find_library('absl_flags_marshalling'),
   cpp.find_library('absl_flags_parse'),
-  cpp.find_library('absl_flags_registry'),
+  cpp.find_library('absl_flags_reflection'),
   cpp.find_library('absl_flags_usage_internal'),
   cpp.find_library('absl_raw_logging_internal'),
   cpp.find_library('absl_strings'),
